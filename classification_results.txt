@@ -1,0 +1,8 @@
+Результаты классификации:
+==================================================
+04-amphibian-gallery-nationalgeographic_1103397.png: frogs (уверенность: 69.27%)
+9682167a93e5ac9e7351d70362b7f481.jpg: trolleybus (уверенность: 71.04%)
+Common_Blackbird.jpg: bird (уверенность: 90.81%)
+IMG_20251113_100126_433.jpg: human (уверенность: 93.96%)
+orig (2).jpg: bread (уверенность: 99.99%)
+trolleybus.jpg: trolleybus (уверенность: 84.73%)
